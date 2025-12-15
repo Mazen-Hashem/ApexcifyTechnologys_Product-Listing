@@ -9,7 +9,7 @@ It allows users to browse products using **Next / Previous / Random** navigation
 
 ## 📌 Project Context
 
-This project was developed as a training on **Frontend Web Developer**, to practice React, Next.js, and advanced JavaScript features.
+This project was developed as a training on **Frontend Web Developer**, to practice HTML, CSS, and advanced JavaScript features.
 
 ---
 
