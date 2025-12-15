@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1 class="title">Product Listing</h1>
+      <p class="subtitle">Browse products, filter results, and navigate easily.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Filters -->
+      <section class="panel">
+        <h2 class="panel-title">Filters</h2>
+
+        <div class="filters">
+          <label class="field">
+            <span class="field-title">Search</span>
+            <input id="searchInput" type="text" placeholder="Search by title or owner..." />
+          </label>
+
+          <label class="field">
+            <span class="field-title">Owner</span>
+            <select id="ownerSelect">
+              <option value="all">All owners</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-title">Min Price</span>
+            <input id="minPrice" type="number" min="0" placeholder="0" />
+          </label>
+
+          <label class="field">
+            <span class="field-title">Max Price</span>
+            <input id="maxPrice" type="number" min="0" placeholder="9999" />
+          </label>
+
+          <div class="filter-actions">
+            <button id="applyFilters" class="btn primary">Apply</button>
+            <button id="resetFilters" class="btn">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Viewer -->
+      <section class="viewer">
+        <div class="viewer-head">
+          <div class="viewer-textBox">
+            <h2 class="title">Product Viewer</h2>
+            <p class="text" id="resultCount">Showing 0 products</p>
+          </div>
+
+          <div class="viewer-actions">
+            <button id="prevBtn" class="btn">← Previous</button>
+            <button id="nextBtn" class="btn">Next →</button>
+          </div>
+        </div>
+
+        <div id="productCard" class="viewer-card" aria-live="polite">
+          <div class="card-media">
+            <img id="productImage" src="" class="img" alt="product image" />
+          </div>
+
+          <div class="card-body">
+            <div class="badge" id="badgeOwner">Owner</div>
+            <h3 class="title" id="productTitle">No product</h3>
+            <div class="meta">
+              <div class="meta-row">
+                <span class="meta-label">Owner</span>
+                <span class="meta-value" id="productOwner">—</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Price</span>
+                <span class="meta-value price" id="productPrice">—</span>
+              </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="card-footer">
+              <span class="text" id="indexLabel">0 / 0</span>
+              <button id="randomBtn" class="btn ghost">Random</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="hint">Tip: Try filtering by owner or price, then use Next/Previous.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="copy-right">© 2025 Mazen Hashem. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="dynamic/app.js"></script>
+</body>
+
+</html>

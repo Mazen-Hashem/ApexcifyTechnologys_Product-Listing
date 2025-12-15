@@ -1,0 +1,81 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  padding: 28px 0 18px;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  background-color: rgba(11, 18, 32, .55);
+
+  .container {
+
+    .title {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  }
+}
+
+
+/* md: standard tablets */
+@media (max-width: 991.98px) {
+  header {
+    padding: 24px 0 14px;
+
+    .container {
+
+      .title {
+        font-size: 24px;
+      }
+
+      .subtitle {
+        margin: 5px 0 0;
+        font-size: 13px;
+      }
+    }
+  }
+}
+
+/* sm: phones (landscape) */
+@media (max-width: 767.98px) {
+  header {
+    padding: 20px 0 10px;
+
+    .container {
+
+      .title {
+        font-size: 20px;
+      }
+
+      .subtitle {
+        margin: 4px 0 0;
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+/* xs: small phones (portrait) */
+@media (max-width: 575.98px) {
+  header {
+    padding: 16px 0 6px;
+  
+    .container {
+  
+      .title {
+        font-size: 16px;
+      }
+  
+      .subtitle {
+        margin: 3px 0 0;
+        font-size: 11px;
+      }
+    }
+  }
+}
